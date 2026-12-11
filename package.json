@@ -41,8 +41,8 @@
     "@playwright/mcp": "^0.0.77",
     "@playwright/test": "^1.61.0",
     "@types/node": "^22.0.0",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "allure-commandline": "^2.43.0",
     "allure-playwright": "^3.10.2",
     "eslint": "^9.0.0",
@@ -53,7 +53,7 @@
     "puppeteer-core": "^25.3.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.5.0",
-    "webdriverio": "^9.0.0",
+    "webdriverio": "^10.2.0",
     "zod": "^3.23.8"
   }
 }
